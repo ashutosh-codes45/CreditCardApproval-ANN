@@ -1,0 +1,446 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>AI Credit Card Approval Predictor</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+<style>
+
+body{
+    background:#0d1117;
+    color:white;
+    font-family:'Segoe UI',sans-serif;
+}
+
+.navbar{
+    background:#111827;
+}
+
+.hero{
+    padding:90px 0;
+}
+
+.hero h1{
+    font-size:3rem;
+    font-weight:700;
+}
+
+.hero span{
+    color:#4ea1ff;
+}
+
+.hero p{
+    color:#c9c9c9;
+}
+
+.btn-custom{
+    background:#4ea1ff;
+    color:white;
+    padding:12px 30px;
+    border-radius:30px;
+}
+
+.btn-custom:hover{
+    background:#2c7df7;
+    color:white;
+}
+
+.credit-card{
+    background:linear-gradient(135deg,#1e40af,#3b82f6);
+    border-radius:20px;
+    padding:35px;
+    height:220px;
+    box-shadow:0 0 35px rgba(0,123,255,.4);
+}
+
+.credit-card h3{
+    margin-top: 20px;
+}
+
+.section-title{
+    text-align:center;
+    margin-bottom:40px;
+    font-weight:bold;
+}
+
+.feature{
+    background:#161b22;
+    border-radius:15px;
+    padding:30px;
+    transition:.3s;
+    height:100%;
+}
+
+.feature:hover{
+    transform:translateY(-8px);
+    box-shadow:0 0 20px rgba(0,123,255,.3);
+}
+
+.feature i{
+    font-size:40px;
+    color:#4ea1ff;
+}
+
+.stats{
+    background:#111827;
+    border-radius:15px;
+    padding:25px;
+}
+
+footer{
+    background:#111827;
+    padding:20px;
+    margin-top:70px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<nav class="navbar navbar-expand-lg navbar-dark">
+<div class="container">
+
+<a class="navbar-brand fw-bold" href="#">
+<i class="bi bi-credit-card-fill"></i>
+AI Credit Approval
+</a>
+
+<button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#menu">
+<span class="navbar-toggler-icon"></span>
+</button>
+
+<div class="collapse navbar-collapse" id="menu">
+
+<ul class="navbar-nav ms-auto">
+
+<li class="nav-item">
+<a class="nav-link" href="#about">About</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="#features">Features</a>
+</li>
+
+<li class="nav-item">
+<a class="btn btn-primary ms-3" href="/predict">
+Predict Now
+</a>
+</li>
+
+</ul>
+
+</div>
+
+</div>
+</nav>
+
+
+<section class="hero">
+
+<div class="container">
+
+<div class="row align-items-center">
+
+<div class="col-lg-6">
+
+<h1>
+AI Powered
+<span>Credit Card Approval</span>
+</h1>
+
+<p class="mt-4">
+
+Predict whether a customer is likely to get a credit card approval using an Artificial Neural Network trained on financial and demographic data.
+
+</p>
+
+<div class="mt-4">
+
+<a href="/predict" class="btn btn-custom">
+Start Prediction
+</a>
+
+</div>
+
+</div>
+
+<div class="col-lg-6">
+
+<div class="credit-card text-white">
+
+<h5>Bank AI System</h5>
+
+<h3>**** **** **** 2048</h3>
+
+<div class="d-flex justify-content-between mt-5">
+
+<div>
+
+<small>Model</small>
+
+<h6>ANN</h6>
+
+</div>
+
+<div>
+
+<small>Accuracy</small>
+
+<h6>83.33%</h6>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+<section class="container my-5">
+
+<div class="row text-center">
+
+<div class="col-md-4">
+
+<div class="stats">
+
+<h2>83.33%</h2>
+
+<p>Test Accuracy</p>
+
+</div>
+
+</div>
+
+<div class="col-md-4">
+
+<div class="stats">
+
+<h2>ANN</h2>
+
+<p>Deep Learning Model</p>
+
+</div>
+
+</div>
+
+<div class="col-md-4">
+
+<div class="stats">
+
+<h2>Instant</h2>
+
+<p>Real-Time Prediction</p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+
+<section id="features" class="container my-5">
+
+<h2 class="section-title">
+
+Features
+
+</h2>
+
+<div class="row g-4">
+
+<div class="col-md-3">
+
+<div class="feature text-center">
+
+<i class="bi bi-cpu"></i>
+
+<h5 class="mt-3">
+
+Deep Learning
+
+</h5>
+
+<p>
+
+Artificial Neural Network trained using TensorFlow.
+
+</p>
+
+</div>
+
+</div>
+
+<div class="col-md-3">
+
+<div class="feature text-center">
+
+<i class="bi bi-speedometer2"></i>
+
+<h5 class="mt-3">
+
+Fast Prediction
+
+</h5>
+
+<p>
+
+Instant prediction after entering customer details.
+
+</p>
+
+</div>
+
+</div>
+
+<div class="col-md-3">
+
+<div class="feature text-center">
+
+<i class="bi bi-shield-lock"></i>
+
+<h5 class="mt-3">
+
+Secure
+
+</h5>
+
+<p>
+
+No user information is permanently stored.
+
+</p>
+
+</div>
+
+</div>
+
+<div class="col-md-3">
+
+<div class="feature text-center">
+
+<i class="bi bi-bar-chart-line"></i>
+
+<h5 class="mt-3">
+
+Risk Analysis
+
+</h5>
+
+<p>
+
+Uses customer financial history for prediction.
+
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+
+<section id="about" class="container my-5">
+
+<h2 class="section-title">
+
+About the Model
+
+</h2>
+
+<div class="row">
+
+<div class="col-lg-6">
+
+<ul class="list-group">
+
+<li class="list-group-item">
+Dataset : Credit Card Approval Dataset
+</li>
+
+<li class="list-group-item">
+Algorithm : Artificial Neural Network
+</li>
+
+<li class="list-group-item">
+Framework : TensorFlow + Keras
+</li>
+
+<li class="list-group-item">
+Frontend : HTML, CSS, Bootstrap
+</li>
+
+<li class="list-group-item">
+Backend : Flask
+</li>
+
+</ul>
+
+</div>
+
+<div class="col-lg-6">
+
+<p>
+
+This project predicts whether a credit card application is likely to be approved based on applicant information. It demonstrates an end-to-end deep learning workflow, including preprocessing, ANN model training, hyperparameter tuning, regularization, and deployment using Flask.
+
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+
+<footer>
+
+<div class="container text-center">
+
+<h5>
+
+AI Credit Card Approval Predictor
+
+</h5>
+
+<p>
+
+Built using Flask • TensorFlow • Bootstrap
+
+</p>
+
+<p>
+
+© 2026 Ashutosh Chauhan
+
+</p>
+
+</div>
+
+</footer>
+
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
